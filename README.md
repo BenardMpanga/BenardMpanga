@@ -2,7 +2,7 @@
 
 # Hi, I'm Benard 👋
 
-**CS Student · IT Assistant · CCNA Candidate**
+**CS Student · Cloud Enthusiast · **
 
 Uganda Christian University, Kampala · Year 2
 
