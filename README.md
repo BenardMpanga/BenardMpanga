@@ -19,9 +19,8 @@ Uganda Christian University, Kampala · Year 2
 
 ## About Me
 
-I'm a second-year Computer Science student at UCU, building things at the intersection of software, networks, and data. My interest in tech started the day my dad brought home our first computer — I haven't stopped tinkering since.
+I'm a second-year Computer Science student at UCU, building things at the intersection of software, networks, and data.
 
-When I'm not writing code, I'm studying for my CCNA, playing chess, shooting photos, or working on my clothing brand concept.
 
 ---
 
@@ -49,7 +48,7 @@ When I'm not writing code, I'm studying for my CCNA, playing chess, shooting pho
 `Git` · `VirtualBox` · `Linux (Ubuntu)` · `VS Code` · `XAMPP` · `Blender`
 
 **Networking**
-`CCNA (in progress)` · `TCP/IP` · `DNS` · `VirtualBox Bridged/NAT Networking`
+` · `TCP/IP` · `DNS` · `VirtualBox Bridged/NAT Networking`
 
 ---
 
@@ -73,7 +72,6 @@ When I'm not writing code, I'm studying for my CCNA, playing chess, shooting pho
 
 ## Currently Learning
 
-- 🌐 CCNA — routing, switching, and network troubleshooting
 - ☕ Java — expanding beyond Python and JS
 - 🔒 Advanced cybersecurity concepts
 
@@ -83,6 +81,6 @@ When I'm not writing code, I'm studying for my CCNA, playing chess, shooting pho
 
 *"The best way to learn is to build something."*
 
-📍 Kampala, Uganda &nbsp;|&nbsp; 🎓 UCU Computer Science &nbsp;|&nbsp; 💼 Open to internships
+📍 Kampala, Uganda &nbsp;|&nbsp; 🎓 UCU Computer Science &nbsp;|&nbsp; 💼 Open to projects
 
 </div>
