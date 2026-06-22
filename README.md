@@ -58,18 +58,6 @@ I'm a second-year Computer Science student at UCU, building things at the inters
 
 ---
 
-## Academic Focus
-
-| Course | Highlights |
-|---|---|
-| Machine Learning | KNN classification, Iris & Census Income datasets |
-| Cybersecurity | DVWA labs, Autopsy forensics, DevTools analysis |
-| Database Systems | Oracle 23ai, PL/SQL, database design |
-| Computational Complexity | Automata, NFA→DFA, Turing machines |
-| Software Construction | Microservices, OOP refactoring |
-
----
-
 ## Currently Learning
 
 - ☕ Java — expanding beyond Python and JS
