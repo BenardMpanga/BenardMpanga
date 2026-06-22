@@ -47,9 +47,6 @@ I'm a second-year Computer Science student at UCU, building things at the inters
 **Tools & Platforms**
 `Git` · `VirtualBox` · `Linux (Ubuntu)` · `VS Code` · `XAMPP` · `Blender`
 
-**Networking**
-` · `TCP/IP` · `DNS` · `VirtualBox Bridged/NAT Networking`
-
 ---
 
 ## Interests
